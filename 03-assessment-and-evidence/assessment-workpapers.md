@@ -1,14 +1,17 @@
 # Readiness assessment workpapers
 
-October baseline (10-01 to 10-31), retests through 2026-11-30. Internal simulated reviewer, not a CPA examination. [Control matrix](../02-risk-and-controls/control-matrix.csv) defines criteria, owner, frequency and expected evidence; [source records](source-records.md) and [request list](evidence-request-list.csv) identify inputs. [Assessment matrix](readiness-assessment.csv) records design and observed status.
+October 2026 baseline; retests through 2026-11-30. Internal readiness review of synthetic evidence.
 
 ## Method
-1. Confirm control intent and local requirement against selected Trust Services Criteria. Assess whether the documented design could address the stated risk.
-2. Establish period and population; request distinct owner records and reconcile identifiers, dates and completeness. Examine evidence; no live test/interview represented.
-3. Compare observations to requirement; retain exceptions and missing proof separately. Ready (scoped) means no exception in reviewed records, not full operating effectiveness. Remediated means scoped correction/retest only; past deviations remain.
-4. Document finding and corrective owner, validate closure evidence independently of implementer, escalate open/overdue issues. CPA sets actual sampling and audit conclusions.
 
-## Results by control
+1. Compare control design to risk and selected Trust Services Criteria using the [control matrix](../02-risk-and-controls/control-matrix.csv).
+2. Reconcile relevant population, period, identifiers, completeness and owner records in the [source evidence](source-records.md) and [request list](evidence-request-list.csv).
+3. Record results in the [assessment matrix](readiness-assessment.csv). Ready = no observed exception within scope; gap = supported deviation; insufficient evidence = no supported conclusion.
+4. Assign findings, validate corrective evidence independently and escalate overdue work.
+
+Examine records only; CPA determines actual procedures and sampling.
+
+## Results
 
 | WP / Control | Test and population | Evidence | Result / judgment |
 |---|---|---|---|
@@ -25,4 +28,6 @@ October baseline (10-01 to 10-31), retests through 2026-11-30. Internal simulate
 | WP-11 / C-11 | 2 stores and 2 endpoints compared to inventory/policy | E-11 | Scoped encryption and access settings match; no claim of all flows |
 | WP-12 / C-12 | Initial and repeat tabletop timelines vs escalation target | E-12/15 | 75min vs 60 → F-06; 35min retest passes; no live incident |
 
-Six initial scoped-ready controls, five operating/assurance gaps, one insufficient-evidence result. Three retests support closure; two gaps and one insufficient-evidence result remain. No retroactive change to October results. [Findings](../04-remediation-and-validation/findings-register.csv) and [tracker](../04-remediation-and-validation/remediation-tracker.csv) link each issue to owner and remediation. The selected tests do not cover all Common Criteria or Availability criteria and do not prove period-wide operating effectiveness.
+Baseline: 6 scoped-ready, 5 gaps, 1 insufficient-evidence result. Three scoped retests pass; two gaps and one evidence issue remain. Historical deviations retained; no claim of complete criteria coverage or period-wide effectiveness.
+
+[Findings](../04-remediation-and-validation/findings-register.csv) · [Corrective actions](../04-remediation-and-validation/remediation-tracker.csv)

@@ -1,6 +1,6 @@
 # Continuous compliance monitoring
 
-ExampleDesk | Internal GRC | Scenario plan and two reporting periods
+ExampleDesk | Internal GRC | Monitoring plan and two reporting periods
 
 | Domain | Cadence | Evidence / escalation |
 |---|---|---|
@@ -14,7 +14,7 @@ ExampleDesk | Internal GRC | Scenario plan and two reporting periods
 | Customer assurance | Per request | Approved responses, commitments and due dates → GRC/Legal |
 | Evidence and remediation | Monthly | Missing evidence, overdue issues, closure proof → GRC/COO |
 
-GRC maintains the [control matrix](../02-risk-and-controls/control-matrix.csv), [request list](../03-assessment-and-evidence/evidence-request-list.csv) and [tracker](../04-remediation-and-validation/remediation-tracker.csv). A tool such as Drata or Vanta could centralize these records, but this exercise uses CSV and Markdown; no platform administration experience claimed. Automated check failure is investigated, not automatically treated as a control failure.
+GRC maintains the [controls](../02-risk-and-controls/control-matrix.csv), [evidence requests](../03-assessment-and-evidence/evidence-request-list.csv) and [tracker](../04-remediation-and-validation/remediation-tracker.csv). CSV/Markdown simulate workflow, not Vanta/Drata administration. Investigate automated check failures before declaring control failure.
 
 ## Reporting results
 
@@ -32,9 +32,17 @@ GRC maintains the [control matrix](../02-risk-and-controls/control-matrix.csv), 
 | WAF evidence | Missing | Still missing |
 | Customer questionnaire | None | 1 draft; approval pending |
 
-This is a corrective-action status report, not a November retest of every control. Do not report 9/12 operating effectively over a period. See [workpapers](../03-assessment-and-evidence/assessment-workpapers.md), [readiness summary](../04-remediation-and-validation/readiness-summary.md).
+Corrective-action status only; November did not retest every control. Do not infer period-wide effectiveness.
 
-## Change and follow-up
-Nov 10 HR notification change impacts C-03; update workflow/control narrative and retain E-13. Nov 8 fictional package patch impacts C-06; retain change approval and rescan E-14. Nov 20 escalation contact change affects C-12; retain E-15. Proposed branch protection for C-05 remains unverified. If a cloud service or scope changes, review risk, data flows, vendor dependencies, control mapping and system description; notify auditor if applicable.
+## Change review
 
-Next month: escalate F-02/F-04; request revised due dates; obtain vendor assurance by Dec 15; collect recurring evidence; complete unassessed criterion coverage before a CPA period is agreed. No new scope required for this educational case.
+| Change | Control | Follow-up |
+|---|---|---|
+| Nov 10 HR notification | C-03 | Update narrative; retain E-13 |
+| Nov 8 package patch | C-06 | Retain approval and rescan E-14 |
+| Nov 20 escalation tree | C-12 | Retain E-15 |
+| Proposed branch protection | C-05 | Obtain deployment/approval evidence; unverified |
+
+Material cloud/scope change: reassess risks, data flows, vendors, control mapping and system description; notify CPA if applicable.
+
+Next period: escalate F-02/F-04; obtain revised dates and recurring evidence; F-05 due Dec 15; finish remaining criteria before CPA period. [Readiness summary](../04-remediation-and-validation/readiness-summary.md).

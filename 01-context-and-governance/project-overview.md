@@ -1,21 +1,18 @@
 # Project overview
 
-ExampleDesk (fictional) is a 45-person B2B SaaS company providing a hosted support-ticket and workflow platform to business customers. Enterprise sales requests an independent SOC 2 report; management wants to identify readiness gaps before engaging a CPA firm and committing to a Type 2 observation period.
+ExampleDesk is a fictional 45-person B2B SaaS company offering hosted support tickets and workflows. Enterprise customers request independent assurance; management needs to evaluate gaps before engaging a CPA and committing to a Type 2 period.
 
-## Business commitments and constraints
+## Business commitments
 
-| Commitment / requirement | Scenario assumption |
+| Area | Scenario requirement |
 |---|---|
-| Service availability | 99.9% monthly availability; no exclusions modeled |
-| Recovery | Internal RTO 8h and RPO 24h for customer ticket database |
-| Security | Workforce MFA, approved access, restricted tenant data, monitored production |
-| Customer communication | Authorized security contact; contractual incident notification based on applicable agreement and legal review |
-| Supplier assurance | Critical suppliers assessed before onboarding and annually; unresolved high risks escalated |
-| Audit | Target a future Security + Availability Type 2 examination; provisional period Jan–Mar 2027 only if readiness improves and CPA agrees |
+| Availability | 99.9% monthly; no exclusions modeled |
+| Recovery | Ticket database RTO 8h / RPO 24h |
+| Security | MFA, approved access, restricted tenant data, monitored production |
+| Notification | Applicable customer agreement and legal requirements |
+| Suppliers | Assess critical vendors before onboarding and annually; escalate high risks |
+| Examination | Security + Availability Type 2; provisional Jan–Mar 2027 subject to readiness and CPA agreement |
 
-Baseline review: October 1–31, 2026; follow-up through November 30, 2026. No real audit, contract or client is involved. The 45-person figure sets company scale; sampled evidence populations are smaller defined sets, not the full workforce or every system event.
+Assessment baseline: October 2026; retests through November 30. The modeled populations are defined subsets, not all 45 employees or system events.
 
-## Objectives
-Demonstrate junior commercial GRC workflows: maintain risk and control records, request/reconcile evidence, evaluate design and observed operation, distinguish gaps from missing proof, track corrective actions, review suppliers, draft accurate customer responses and support ongoing compliance. The case study uses representative controls, not the entire Security and Availability criteria set.
-
-[System context](system-context.md) | [Scope](soc2-scope.md) | [Responsibilities](responsibility-matrix.md)
+[System context](system-context.md) · [SOC 2 scope](soc2-scope.md) · [Responsibilities](responsibility-matrix.md) · [Security policy](security-policy.md)

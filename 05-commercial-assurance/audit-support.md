@@ -1,8 +1,6 @@
 # Audit support and evidence handoff
 
-ExampleDesk | Internal readiness exercise | Not a real CPA request list
-
-The independent service auditor determines actual examination procedures and sample selection. Management owns control operation, description and assertion. GRC coordinates requests, evidence quality, owners, follow-up and secure handoff.
+Mock CPA request list | Internal readiness exercise. CPA selects procedures and samples; management owns controls, description and assertion; GRC coordinates evidence.
 
 | Mock request | Requested population / artifact | Evidence link | Handoff status |
 |---|---|---|---|
@@ -13,9 +11,10 @@ The independent service auditor determines actual examination procedures and sam
 | PBC-05 | Supplier assurance | E-10 | Partial; F-05 open |
 | PBC-06 | Backup and restore | E-08 | Prepared; scope one restore sample |
 
-[Evidence request list](../03-assessment-and-evidence/evidence-request-list.csv) tracks owner, period, status and due date; [source records](../03-assessment-and-evidence/source-records.md) are synthetic input summaries. For actual handoff obtain complete immutable population exports, query/filter details, evidence timestamps, relevant approvals and redaction; restrict permissions. Maintain request version and record reviewer follow-ups.
+[Request list](../03-assessment-and-evidence/evidence-request-list.csv) tracks owner, period, due date and status. [Source records](../03-assessment-and-evidence/source-records.md) are synthetic summaries. Actual handoff requires immutable population exports, filters, timestamps, approvals, redaction, restricted access and request/version tracking.
 
-## Sample walkthrough notes
-For production change, owner explains request → PR → independent approval → CI test → deployment → rollback. Reconcile deployment IDs to PR/approval records; DEP-03 reveals self-approval and no emergency justification. Ask owner how branch protection and emergency change paths are enforced; obtain configuration and next deployment record. No actual interview performed. Document deviation, not a fabricated explanation. Auditor decides whether additional testing is needed.
+## Production change walkthrough
 
-Never backdate approvals, conceal exceptions or substitute a policy for operating evidence. October results stay in the readiness history even after retests. Actual observation period and audit plan remain unapproved.
+Request → PR → independent approval → CI test → deployment → rollback. Reconcile deployment IDs to approval records: DEP-03 self-approved without emergency justification. Ask owner about branch protection and emergency changes; obtain configuration and subsequent deployment evidence. No actual interview. Retain the exception; auditor determines further testing.
+
+Do not backdate approvals, conceal deviations or substitute policy for operating evidence. Observation period and audit plan remain unapproved.

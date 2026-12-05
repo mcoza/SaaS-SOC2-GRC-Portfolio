@@ -1,8 +1,8 @@
 # Security policy and control requirements
 
-ExampleDesk | POL-01 | v1.0 | scenario approval COO 2026-10-01 | owner Security | review annually or material change
+ExampleDesk | POL-01 v1.0 | Owner: Security | Scenario COO approval: 2026-10-01 | Annual/material-change review
 
-Scope: hosted service and supporting people, processes and systems. Requirements are company-specific assumptions; SOC 2 does not prescribe these exact frequencies or thresholds.
+Scope: hosted service and supporting people, processes and systems. Frequencies and thresholds are company requirements, not universal SOC 2 mandates.
 
 | Domain | Requirement | Control |
 |---|---|---|
@@ -17,6 +17,6 @@ Scope: hosted service and supporting people, processes and systems. Requirements
 | Data | Inventory/classify tenant records; encryption at rest/in transit, restricted storage and access | C-11 |
 | Incident response | Annual exercise and after significant change; exercise escalation within 60min; recovery and lessons documented | C-12 |
 
-Exceptions: record requirement, owner, justification, risk, compensating controls, COO approval, expiry and review date; expired or unapproved exceptions are not accepted. Policy owner obtains acknowledgment and training records, reviews policy changes, and tracks exceptions. Training and acknowledgment are part of the broader governance program; effectiveness is not tested in this scoped case.
+Exceptions require affected requirement, owner, justification, risk, compensating controls, COO approval, expiry and review date. Expired or unapproved exceptions are invalid.
 
-Approval/oversight evidence: E-01 in [source records](../03-assessment-and-evidence/source-records.md).
+Policy owner maintains acknowledgments, training, changes and exceptions. Training effectiveness is outside the assessment scope. Approval/oversight: E-01 in [source records](../03-assessment-and-evidence/source-records.md).

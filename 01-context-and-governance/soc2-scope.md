@@ -1,23 +1,33 @@
-# SOC 2 scope and examination context
+# SOC 2 scope
 
 ExampleDesk hosted ticketing platform | Draft management scope | 2026-11-30
 
-Security (Common Criteria CC1–CC9) and Availability (A1) are proposed because customers rely on protection and reliable operation. Confidentiality, Processing Integrity and Privacy are not proposed as additional categories in this exercise; exclusion does not remove contractual, privacy or security obligations. Relevant encryption/data-handling controls remain within Security scope.
+## Proposed examination
 
-The [system context](system-context.md) identifies infrastructure, software, people, procedures and data. Production and the supporting identity, development, monitoring, backup and support processes are included. Corporate payroll and unrelated office systems excluded unless they support scoped controls; HR personnel events relevant to access are included.
+| Scope decision | Rationale |
+|---|---|
+| Security (CC1–CC9) | Protect customer data and service infrastructure |
+| Availability (A1) | Support reliability commitments |
+| Other categories | Confidentiality, Processing Integrity and Privacy not added; contractual/privacy obligations and Security data-handling controls still apply |
+| Included | Production, workforce identity, relevant HR events, development, monitoring, backup and support |
+| Excluded | Payroll and unrelated office systems unless supporting scoped controls |
+| Timing | Provisional Jan–Mar 2027; subject to readiness and CPA agreement |
 
-## Report type and boundary
-Type 1 addresses description and suitability of control design at a specified date; Type 2 additionally addresses operating effectiveness over a specified period. Management owns the system description and assertion; an independent CPA service auditor determines scope, tests and reports. This project is internal readiness work, not either report. October baseline and November retests are preparation only, outside the provisional future period (Jan–Mar 2027, subject to readiness and CPA agreement).
+[System context](system-context.md) identifies infrastructure, software, people, procedures and data.
 
-Proposed carve-out for CloudHost infrastructure services and NotifyCloud notification delivery where their controls are necessary: their controls are outside ExampleDesk's examination scope, but their services, relevant assumed complementary subservice organization controls (CSOCs) and ExampleDesk's monitoring remain described. Confirm final treatment with CPA. SupportMail is a vendor dependency; assess whether it meets the subservice definition before finalizing.
+Type 1 addresses system description and suitability of control design at a date; Type 2 additionally addresses operating effectiveness over a period. October assessments and November retests are readiness activities, outside the proposed examination period. Management owns description and assertion; the independent CPA determines examination procedures and reports.
 
-| Assumed complementary control | Responsible party | ExampleDesk response |
+## Subservice organizations and complementary controls
+
+Propose carve-out for CloudHost and NotifyCloud where their controls are necessary. Describe dependencies and relevant complementary subservice organization controls (CSOCs), while retaining ExampleDesk's monitoring responsibility. Confirm final treatment with the CPA, including whether SupportMail qualifies as a subservice organization.
+
+| Assumed control | Party | ExampleDesk response |
 |---|---|---|
-| Data-center physical security and underlying service resilience | CloudHost (CSOC) | Review relevant supplier assurance and exceptions |
-| Notification infrastructure security/availability | NotifyCloud (CSOC, if relied upon) | Review scoped assurance and service metrics |
-| Customer manages tenant users and removes departed users | Customer (CUEC) | Document in onboarding and questionnaire; provider enforces platform access controls |
-| Customer protects own credentials and reports suspected misuse | Customer (CUEC) | Provide security guidance and response channel |
+| Physical security and underlying resilience | CloudHost (CSOC) | Review assurance and exceptions |
+| Notification infrastructure security/availability | NotifyCloud (CSOC, if relied upon) | Review assurance and metrics |
+| Manage tenant users and remove departed users | Customer (CUEC) | Document onboarding responsibilities; enforce platform controls |
+| Protect credentials and report suspected misuse | Customer (CUEC) | Provide security guidance and response channel |
 
-A complete system description must address actual commitments, requirements, system components, relevant incidents and changes, criteria, and complementary controls, as applicable. This is a scoped excerpt, not management's formal assertion. Selected control coverage does not mean all CC or A1 requirements have been assessed.
+See [supplier review](../05-commercial-assurance/vendor-risk-review.md). A full system description requires actual commitments, requirements, components, relevant incidents and changes, criteria and complementary controls. This excerpt does not establish complete criteria coverage or a formal assertion.
 
-References: [AICPA Trust Services Criteria](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022), [Description Criteria](https://www.aicpa-cima.com/resources/download/get-description-criteria-for-your-organizations-soc-2-r-report).
+References: [Trust Services Criteria](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022), [Description Criteria](https://www.aicpa-cima.com/resources/download/get-description-criteria-for-your-organizations-soc-2-r-report).

@@ -1,6 +1,6 @@
 # System context
 
-ExampleDesk operates a multi-tenant ticketing platform. Customers submit support tickets and attachments; tenant administrators manage their own users. No payment card processing or health-data service is assumed. Ticket content and contact details may contain personal information; legal/privacy obligations remain applicable.
+ExampleDesk hosts multi-tenant support tickets and attachments. Tenant administrators manage their users. Records may contain personal information; no payment card or health-data service is assumed.
 
 ```text
 Customers / tenant administrators
@@ -28,4 +28,4 @@ Cloud hosting, support mail and notification suppliers -> service dependencies
 | Monitoring and backup | Security/Platform | Events, encrypted snapshots |
 | Support console and supplier connections | Operations | Customer contact and support records |
 
-External supplier services are identified in [vendor review](../05-commercial-assurance/vendor-risk-review.md); ExampleDesk retains responsibility for its own configurations, access and monitoring. [Scope](soc2-scope.md) describes carve-out and customer responsibilities. This is a logical system description excerpt, not proof of deployed infrastructure.
+ExampleDesk retains responsibility for its own configuration, access and monitoring. See [scope](soc2-scope.md) for carve-out and customer responsibilities; [vendor review](../05-commercial-assurance/vendor-risk-review.md) for dependencies. Logical design, not verified deployed infrastructure.

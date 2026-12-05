@@ -1,6 +1,6 @@
-# Customer assurance and questionnaire exercise
+# Customer security questionnaire
 
-ExampleDesk | Fictional enterprise prospect | Draft responses as of 2026-11-30. GRC drafts; Security verifies technical claims; Legal reviews commitments and disclosure; COO approves external release. No actual response sent.
+ExampleDesk | Fictional enterprise prospect | Draft 2026-11-30
 
 | Customer question | Proposed accurate response | Evidence / status |
 |---|---|---|
@@ -13,7 +13,8 @@ ExampleDesk | Fictional enterprise prospect | Draft responses as of 2026-11-30. 
 | Do you assess suppliers? | Critical vendors are reviewed before onboarding and periodically; a current critical supplier assurance gap is being tracked. | C-10, F-05 |
 | What is your incident notification timeline? | Notify according to applicable agreement and legal requirements. Security and Legal must confirm any specific proposed deadline before commitment. | C-12, policy |
 
-Do not send raw internal logs, vulnerability details, vendor reports or customer identifiers without authorization. Provide approved summaries or restricted evidence under NDA where appropriate; route unsupported answers or contractual promises to owners rather than guessing. A public readiness exercise does not create a SOC 2 report or certify a company.
+## Request and approval
 
-## Request tracking
-REQ-01 questionnaire received Nov 25; draft Nov 28; technical/legal approval pending Nov 30; proposed due Dec 5. Owner GRC; route open items to Security/Legal. Record approved version and delivery only when approved. Customer responsibilities include managing tenant users and protecting credentials; see [scope](../01-context-and-governance/soc2-scope.md).
+REQ-01 received Nov 25; drafted Nov 28; technical/legal approval pending Nov 30; due Dec 5. GRC drafts; Security verifies; Legal reviews commitments/disclosure; COO approves release. Retain approved version and delivery record.
+
+Use approved summaries or restricted evidence under NDA; do not disclose raw logs, vulnerabilities, supplier reports or customer identifiers without authorization. Escalate unsupported answers and contractual promises. No response sent. See [scope](../01-context-and-governance/soc2-scope.md) for customer responsibilities.

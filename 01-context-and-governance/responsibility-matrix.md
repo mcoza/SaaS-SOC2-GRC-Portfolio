@@ -1,6 +1,6 @@
 # Responsibility matrix
 
-R = performs; A = accountable; C = consulted; I = informed. Fictional roles.
+R = Responsible · A = Accountable · C = Consulted · I = Informed · A/R = both.
 
 | Activity | COO | GRC | Security | IT/HR | Engineering | Platform | Operations | Legal |
 |---|---|---|---|---|---|---|---|---|
@@ -17,4 +17,6 @@ R = performs; A = accountable; C = consulted; I = informed. Fictional roles.
 | Corrective action closure | A | R | C | C | C | C | C | I |
 | Risk acceptance / exceptions | A | C | C | I | C | C | C | C |
 
-Control owners produce evidence and implement fixes; GRC coordinates and evaluates evidence with senior review. GRC must not self-approve its own corrective work; senior Security/COO reviews closure. Business risk owners are assigned in [risk register](../02-risk-and-controls/risk-register.csv). COO approves time-limited risk acceptance with rationale and compensating controls; legal reviews contractual/privacy implications. Independent CPA owns examination judgments, not internal GRC. No simulated role approval represents a real signature.
+Control owners operate controls and supply evidence. GRC coordinates and evaluates; senior Security/COO reviews closure independently of the implementer. COO approves time-limited risk acceptance; Legal reviews contractual/privacy implications. CPA owns examination judgments.
+
+Risk owners: [register](../02-risk-and-controls/risk-register.csv).
