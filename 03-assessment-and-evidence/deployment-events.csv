@@ -1,0 +1,5 @@
+"Deployment ID","Deploy UTC","Author","Approver","Approval UTC","Tests","Rollback","Emergency exception"
+"DEP-01","2026-10-03 16:00","ENG-01","ENG-02","2026-10-03 14:00","Pass","Documented","None"
+"DEP-02","2026-10-09 18:00","ENG-02","ENG-03","2026-10-09 16:00","Pass","Documented","None"
+"DEP-03","2026-10-16 17:00","ENG-01","ENG-01","2026-10-16 16:00","Pass","Documented","None"
+"DEP-04","2026-10-27 15:00","ENG-03","ENG-02","2026-10-27 13:00","Pass","Documented","None"

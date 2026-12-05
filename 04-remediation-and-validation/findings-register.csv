@@ -1,1 +1,7 @@
-Finding ID,Control ID,Finding,Risk,Owner,Status
+"Finding ID","Control ID","Risk ID","Finding type","Finding","Priority (internal)","Owner","Identified date","Current status","Evidence / limitation"
+"F-01","C-03","R-01","Operating deviation","Leaver P-02 disabled after 31h against 24h policy","High","IT / HR","2026-10-31","Closed","E-13; prior exception remains historical"
+"F-02","C-05","R-02","Operating deviation","DEP-03 deployed with no independent approval; no emergency justification","High","Engineering Lead","2026-10-31","Open","No follow-up deployment evidence"
+"F-03","C-06","R-03","Operating deviation","V-01 confirmed high remained open after 30-day deadline","High","Engineering Lead","2026-10-31","Closed","E-14; historical overdue retained"
+"F-04","C-07","R-04","Evidence gap","WAF ingestion evidence missing; operation not established","High","Security Lead","2026-10-31","Open","Missing October/November source records"
+"F-05","C-10","R-06","Assurance gap","Critical cloud supplier report period gap and unverified complementary controls","High","Operations Lead","2026-10-31","Open","Updated assurance and customer-side control validation pending"
+"F-06","C-12","R-04","Operating deviation","Tabletop escalation took 75 minutes vs 60-minute target","Moderate","Security Lead","2026-10-31","Closed","E-15; exercise retest only"

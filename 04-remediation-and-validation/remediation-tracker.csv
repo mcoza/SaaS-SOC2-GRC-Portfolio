@@ -1,1 +1,7 @@
-Finding ID,Corrective Action,Owner,Due Date,Status,Validation Required
+"Finding ID","Corrective action","Owner","Original due date","Status","Validation required","Actual closure","Closure evidence","As of 2026-11-30"
+"F-01","HR termination notification workflow; disable within target; retain next event","IT / HR","2026-11-15","Closed","Independent next leaver event and workflow change","2026-11-12","E-13","Closed on time"
+"F-02","Enforce independent production approval; review emergency exception workflow","Engineering Lead","2026-11-20","Open","Branch protection export plus next independent approval and deployment record","","","Overdue; escalate to COO"
+"F-03","Apply fictional fixed package; verify authenticated rescan; review SLA monitoring","Engineering Lead","2026-11-15","Closed","Change approval, version, rescan and ticket","2026-11-08","E-14","Closed on time"
+"F-04","Obtain source inventory and WAF ingestion evidence; verify four-source review","Security Lead","2026-11-20","Open","Dated export and reviewer signoff; if gap confirmed, correct and retest","","","Overdue; evidence not received"
+"F-05","Obtain current scoped report/bridge information; map and validate customer-side controls","Operations Lead","2026-12-15","Open","Report scope/period/exceptions review; CUEC verification; approved residual-risk decision if needed","","","Open; due 12-15"
+"F-06","Update escalation contact tree; repeat exercise and record lessons","Security Lead","2026-11-25","Closed","Repeat exercise within 60min; approved action record","2026-11-22","E-15","Closed on time"
