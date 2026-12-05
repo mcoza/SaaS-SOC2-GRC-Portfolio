@@ -19,7 +19,7 @@ October baseline (10-01 to 10-31), retests through 2026-11-30. Internal simulate
 | WP-05 / C-05 | All 4 modeled deployment events, independent approvals before release, tests and rollback | E-05 | DEP-03 self-approved; 3/4 pass → F-02; no retest |
 | WP-06 / C-06 | All 3 selected scan records and weekly runs; validate asset/version and due date | E-06 | V-01 confirmed overdue 6 days at Oct 31; V-02 medium in progress; V-03 false positive; F-03; E-14 verified fix |
 | WP-07 / C-07 | Four required sources vs ingestion/review records | E-07 | 3 sources current; WAF not supplied → F-04 insufficient evidence; request export, do not claim collector failed |
-| WP-08 / C-08 | 31 modeled daily job records and one sampled restore summary | E-08 | 31/31 reported success; 3h RTO and 8h RPO, integrity pass; not all datasets |
+| WP-08 / C-08 | Aggregate 31-job summary and one sampled restore record | E-08 | 31/31 reported success in summary; individual job records not verified; 3h RTO and 8h RPO, integrity pass; not all datasets |
 | WP-09 / C-09 | One monthly availability/capacity review | E-09 | 99.9552% vs 99.9%; peak 72% vs 80%; no exception |
 | WP-10 / C-10 | All 3 modeled vendors; assurance scope, dates, exceptions and customer obligations | E-10 | Critical CloudHost coverage gap and complementary controls unverified → F-05; no acceptance |
 | WP-11 / C-11 | 2 stores and 2 endpoints compared to inventory/policy | E-11 | Scoped encryption and access settings match; no claim of all flows |

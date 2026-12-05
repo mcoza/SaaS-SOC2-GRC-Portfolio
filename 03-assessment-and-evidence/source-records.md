@@ -32,7 +32,7 @@ Weekly scanner schedule record: October runs 2, 9, 16, 23, 30. Monthly review si
 Required sources: identity auth, cloud audit, application admin, WAF. Oct 31 10:00Z export: auth last event 09:55Z, cloud 09:57Z, app admin 09:43Z; WAF row missing. October review ticket LOG-01 signed but notes WAF export not supplied. November request LOG-02 unanswered for WAF; no current complete four-source evidence. This is evidence insufficiency, not proof WAF logging disabled.
 
 ## E-08 — Backup and recovery
-Backup job ledger Oct 1–31: 31 scheduled daily jobs, 31 reported success. Sample RT-01 Oct 18: snapshot 00:00Z; simulated disruption 08:00Z; restore complete 11:00Z; expected/actual checksum equal; application owner verifies sample ticket retrieval. RTO 3h vs 8h; data age 8h vs RPO 24h. Single dataset only; not a full failover exercise.
+Backup job ledger Oct 1–31: 31 scheduled daily jobs, 31 reported success (aggregate summary; individual job rows not supplied). Sample RT-01 Oct 18: snapshot 00:00Z; simulated disruption 08:00Z; restore complete 11:00Z; expected/actual checksum equal; application owner verifies sample ticket retrieval. RTO 3h vs 8h; data age 8h vs RPO 24h. Single dataset only; not a full failover exercise.
 
 ## E-09 — Availability
 October has 44,640 minutes. Monitoring record shows 20 minutes unplanned downtime (no excluded minutes); peak capacity 72%; dashboard review signed Oct 31. Uptime = (44,640–20)/44,640 = 99.9552%, above 99.9% target; capacity below 80% alert threshold. No claim about other months.

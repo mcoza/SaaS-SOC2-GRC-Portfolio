@@ -9,7 +9,7 @@ Scope: hosted service and supporting people, processes and systems. Requirements
 | Governance | Approved policy, assigned owners, quarterly leadership review of risk and deficiencies | C-01/02 |
 | Access | Approval before grant; workforce leavers disabled within 24h; quarterly admin review and MFA | C-03/04 |
 | Changes | Independent approval and test before deployment; documented emergency reason and retrospective approval within one business day; rollback plan | C-05 |
-| Vulnerability | Weekly scan; monthly review; confirmed high corrected within 30 calendar days or approved exception | C-06 |
+| Vulnerability | Weekly scan; monthly review; confirmed high corrected within 30 calendar days, medium within 60 calendar days, or approved exception | C-06 |
 | Logging | Four required sources current within 24h; documented monthly review | C-07 |
 | Recovery | Daily backups; quarterly sampled restore; RTO 8h/RPO 24h | C-08 |
 | Availability | Review 99.9% monthly commitment and 80% capacity threshold | C-09 |

@@ -6,8 +6,8 @@ All supplier names, documents and dates are fabricated. No real SOC reports, aud
 
 | Vendor | Service / data | Tier | Evidence reviewed (fictional) | Disposition |
 |---|---|---|---|---|
-| VND-01 CloudHost | Managed infrastructure/DB; tenant data; outage dependency | Critical | Summary of SOC 2 Type 2 Security + Availability period Jan–Jun 2026; scoped hosting service; no relevant exceptions noted in synthetic abstract; gap Jul–Oct; customer access and backup controls listed | Conditional recommendation; F-05 open; no risk acceptance |
-| VND-02 NotifyCloud | Transactional messages; minimal contact data; delivery dependency | High | Synthetic Type 2 Security + Availability period Oct 2025–Sep 2026; relevant delivery service in scope; no relevant exceptions in abstract; customer API-key restriction required | Scoped review complete; confirm future CSOC treatment with CPA |
+| VND-01 CloudHost | Managed infrastructure/DB; tenant data; outage dependency | Critical | Summary of SOC 2 Type 2 Security + Availability period Jan–Jun 2026; scoped hosting service; unmodified opinion in synthetic abstract; no relevant exceptions noted; gap Jul–Oct; customer access and backup controls listed | Conditional recommendation; F-05 open; no risk acceptance |
+| VND-02 NotifyCloud | Transactional messages; minimal contact data; delivery dependency | High | Synthetic Type 2 Security + Availability period Oct 2025–Sep 2026; relevant delivery service in scope; unmodified opinion in synthetic abstract; no relevant exceptions noted; customer API-key restriction required | Scoped review complete; confirm future CSOC treatment with CPA |
 | VND-03 SupportMail | Support mailbox/contact details; alternate workflow available | Moderate | Questionnaire and DPA summary dated Oct 2026; MFA and retention described; no independent report provided | Recommend scoped approval subject to Operations/Legal review; do not equate questionnaire to attestation |
 
 ## VND-01 detailed review
