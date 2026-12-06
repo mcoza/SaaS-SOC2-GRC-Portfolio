@@ -4,6 +4,14 @@
 
 ExampleDesk, a fictional B2B SaaS provider, is preparing for a future SOC 2 Type 2 examination covering Security and Availability. This case study uses synthetic records to demonstrate risk, control assessment and commercial assurance workflows. No actual audit or assurance report is claimed.
 
+## Project approach
+
+**Problem:** Enterprise customers need credible security and availability assurance, but policies, vendor reports and closed tickets alone do not establish that controls operate effectively.
+
+**Approach:** I start with service commitments and business risks, translate selected SOC 2 criteria into testable controls, evaluate evidence against those requirements, and track gaps through remediation. I use the results to inform audit readiness, supplier decisions and customer responses.
+
+[Analyst reasoning](analyst-reasoning.md) explains the decisions, alternatives and evidence limits behind this case study.
+
 ## At a glance — 2026-11-30
 
 | Coverage | Results |
