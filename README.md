@@ -1,6 +1,6 @@
 # SaaS SOC 2 GRC Portfolio
 
-**Commercial GRC · SOC 2 readiness · Vendor risk · Customer assurance**
+**Commercial GRC, SOC 2 readiness, vendor risk and customer assurance**
 
 ExampleDesk, a fictional B2B SaaS provider, is preparing for a future SOC 2 Type 2 examination covering Security and Availability. This case study uses synthetic records to demonstrate risk, control assessment and commercial assurance workflows. No actual audit or assurance report is claimed.
 

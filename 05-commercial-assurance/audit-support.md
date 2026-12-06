@@ -1,6 +1,6 @@
 # Audit support and evidence handoff
 
-Mock CPA request list | Internal readiness exercise. CPA selects procedures and samples; management owns controls, description and assertion; GRC coordinates evidence.
+Mock CPA request list for an internal readiness exercise. CPA selects procedures and samples; management owns controls, description and assertion; GRC coordinates evidence.
 
 | Mock request | Requested population / artifact | Evidence link | Handoff status |
 |---|---|---|---|

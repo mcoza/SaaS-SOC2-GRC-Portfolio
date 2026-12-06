@@ -1,6 +1,6 @@
 # Security policy and control requirements
 
-ExampleDesk | POL-01 v1.0 | Owner: Security | Scenario COO approval: 2026-10-01 | Annual/material-change review
+ExampleDesk security policy POL-01, version 1.0. Security owns the policy, with simulated COO approval on October 1, 2026. Review annually or after a material change.
 
 Scope: hosted service and supporting people, processes and systems. Frequencies and thresholds are company requirements, not universal SOC 2 mandates.
 

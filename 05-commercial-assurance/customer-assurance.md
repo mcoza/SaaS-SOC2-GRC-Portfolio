@@ -1,6 +1,6 @@
 # Customer security questionnaire
 
-ExampleDesk | Fictional enterprise prospect | Draft 2026-11-30
+Draft ExampleDesk questionnaire for a fictional enterprise prospect, November 30, 2026.
 
 | Customer question | Proposed accurate response | Evidence / status |
 |---|---|---|

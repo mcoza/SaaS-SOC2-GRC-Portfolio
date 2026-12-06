@@ -1,6 +1,6 @@
 # SOC 2 scope
 
-ExampleDesk hosted ticketing platform | Draft management scope | 2026-11-30
+Draft management scope for the ExampleDesk hosted ticketing platform, November 30, 2026.
 
 ## Proposed examination
 

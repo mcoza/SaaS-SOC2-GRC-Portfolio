@@ -1,6 +1,6 @@
 # Continuous compliance monitoring
 
-ExampleDesk | Internal GRC | Monitoring plan and two reporting periods
+Internal GRC monitoring plan and results for two ExampleDesk reporting periods.
 
 | Domain | Cadence | Evidence / escalation |
 |---|---|---|

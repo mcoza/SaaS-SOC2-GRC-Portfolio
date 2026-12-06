@@ -1,6 +1,6 @@
 # Management readiness summary
 
-ExampleDesk | 2026-11-30 | Internal readiness
+Internal readiness summary for ExampleDesk as of November 30, 2026.
 
 **Recommendation:** defer commitment to a Type 2 period until priority gaps are corrected, recurring evidence is reliable, remaining criteria and system description are completed, and management and CPA agree scope and timing.
 
@@ -29,4 +29,4 @@ R-03 provisional scoped estimate: 15 High (from 20), based on V-01 correction; n
 
 Fix → independent evidence/retest → dated validation → close/reopen. Retain original due date and actual closure; record approved schedule changes. Escalate overdue items to COO. Only authorized management accepts residual risk with justification, scope, compensating controls and expiry.
 
-[Risk register](../02-risk-and-controls/risk-register.csv) · [Findings](findings-register.csv) · [Tracker](remediation-tracker.csv) · [Monitoring](../06-continuous-compliance/monitoring.md)
+See [Risk register](../02-risk-and-controls/risk-register.csv), [Findings](findings-register.csv), [Tracker](remediation-tracker.csv), and [Monitoring](../06-continuous-compliance/monitoring.md).

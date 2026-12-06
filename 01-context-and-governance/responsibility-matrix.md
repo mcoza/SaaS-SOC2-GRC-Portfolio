@@ -1,6 +1,6 @@
 # Responsibility matrix
 
-R = Responsible · A = Accountable · C = Consulted · I = Informed · A/R = both.
+R = Responsible, A = Accountable, C = Consulted, I = Informed, A/R = both.
 
 | Activity | COO | GRC | Security | IT/HR | Engineering | Platform | Operations | Legal |
 |---|---|---|---|---|---|---|---|---|

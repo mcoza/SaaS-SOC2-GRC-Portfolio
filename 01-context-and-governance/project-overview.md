@@ -15,4 +15,4 @@ ExampleDesk is a fictional 45-person B2B SaaS company offering hosted support ti
 
 Assessment baseline: October 2026; retests through November 30. The modeled populations are defined subsets, not all 45 employees or system events.
 
-[System context](system-context.md) · [SOC 2 scope](soc2-scope.md) · [Responsibilities](responsibility-matrix.md) · [Security policy](security-policy.md)
+See [System context](system-context.md), [SOC 2 scope](soc2-scope.md), [Responsibilities](responsibility-matrix.md), and [Security policy](security-policy.md).

@@ -1,6 +1,6 @@
 # Third-party risk and supplier assurance
 
-ExampleDesk | C-10 / CC9.2 / R-06 | Review 2026-10-31; status 2026-11-30
+ExampleDesk review of C-10 (CC9.2) and R-06, conducted October 31, 2026, with status as of November 30.
 
 Assess criticality by data access, dependency and substitutability. Review before onboarding, annually for critical vendors and after significant changes. Supplier names and evidence summaries are fictional.
 
@@ -16,8 +16,8 @@ Request current report or bridge information, scope/locations, opinion/exception
 
 Cloud physical security/resilience is a proposed CSOC. CloudHost CUECs require ExampleDesk IAM and backup controls: C-04/E-04 supports named admin MFA; C-08/E-08 supports one restore. Full applicability and recurring effectiveness remain unverified.
 
-**Owner:** Operations · **Due:** 2026-12-15 · **Action:** obtain evidence, map CUECs to owners, validate coverage and route unresolved risk to COO. Conditional recommendation only; no approved renewal or risk acceptance.
+Operations owns the follow-up, due December 15, 2026. Obtain evidence, map CUECs to owners, validate coverage and route unresolved risk to the COO. Conditional recommendation only; no approved renewal or risk acceptance.
 
 Workflow: inventory → tier → assurance review → complementary controls → findings/treatment → authorized decision → reassessment.
 
-[Findings](../04-remediation-and-validation/findings-register.csv) · [Tracker](../04-remediation-and-validation/remediation-tracker.csv)
+See [Findings](../04-remediation-and-validation/findings-register.csv) and [Tracker](../04-remediation-and-validation/remediation-tracker.csv).

@@ -30,4 +30,4 @@ Examine records only; CPA determines actual procedures and sampling.
 
 Baseline: 6 scoped-ready, 5 gaps, 1 insufficient-evidence result. Three scoped retests pass; two gaps and one evidence issue remain. Historical deviations retained; no claim of complete criteria coverage or period-wide effectiveness.
 
-[Findings](../04-remediation-and-validation/findings-register.csv) · [Corrective actions](../04-remediation-and-validation/remediation-tracker.csv)
+See [Findings](../04-remediation-and-validation/findings-register.csv) and [Corrective actions](../04-remediation-and-validation/remediation-tracker.csv).
