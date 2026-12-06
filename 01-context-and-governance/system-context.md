@@ -2,21 +2,25 @@
 
 ExampleDesk hosts multi-tenant support tickets and attachments. Tenant administrators manage their users. Records may contain personal information; no payment card or health-data service is assumed.
 
-```text
-Customers / tenant administrators
-          |
-       HTTPS
-          v
-Cloud edge / WAF -> SaaS application / API -> Tenant database
-                            |                -> Object storage
-                            |                -> Backup vault
-                            v
-                      Application logs
-Workforce -> SSO/MFA -> approved admin paths -> production
-Engineering -> Git / CI-CD -> approved deployments -> production
-Auth / cloud audit / app admin / WAF -> centralized monitoring
-Support staff -> restricted support console -> authorized tenant access
-Cloud hosting, support mail and notification suppliers -> service dependencies
+```mermaid
+flowchart TD
+    Customers["Customers / tenant administrators"] --> HTTPS["HTTPS"]
+    HTTPS --> Edge["Cloud edge / WAF"]
+    Edge --> App["SaaS application / API"]
+    App --> DB["Tenant database"]
+    App --> Storage["Object storage"]
+    App --> Backup["Backup vault"]
+    App --> Logs["Application logs"]
+    Workforce["Workforce"] --> SSO["SSO / MFA"]
+    SSO --> Admin["Approved admin paths"]
+    Admin --> Prod["Production"]
+    Engineering["Engineering"] --> CI["Git / CI-CD"]
+    CI --> Deploy["Approved deployments"]
+    Deploy --> Prod
+    Events["Auth, cloud audit, app admin and WAF events"] --> Monitor["Centralized monitoring"]
+    Staff["Support staff"] --> Console["Restricted support console"]
+    Console --> Tenant["Authorized tenant access"]
+    Suppliers["Cloud hosting, support mail and notification suppliers"] --> Dependencies["Service dependencies"]
 ```
 
 | Component | In-scope responsibilities | Key data |
